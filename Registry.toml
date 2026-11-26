@@ -1,6 +1,6 @@
 name = "LingXiaoRegistry"
 uuid = "9297cd73-e98c-457b-96a8-ce091679fa19"
-repo = "file:///home/hyzhou/simulation/LingXiaoPlasma/LingXiaoRegistry"
+repo = "https://github.com/henry2004y/LingXiaoRegistry.git"
 description = "Local registry for LingXiaoPlasma packages"
 
 [packages]

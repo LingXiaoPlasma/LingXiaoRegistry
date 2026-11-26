@@ -1,3 +1,3 @@
 name = "LingXiaoPhysics"
 uuid = "da3856f9-2884-4a47-9307-aaf4072868e2"
-repo = "file:///home/hyzhou/simulation/LingXiaoPlasma/LingXiaoPhysics.jl"
+repo = "https://github.com/henry2004y/LingXiaoPhysics.jl.git"

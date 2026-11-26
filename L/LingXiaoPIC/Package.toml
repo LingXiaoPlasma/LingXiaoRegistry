@@ -1,3 +1,3 @@
 name = "LingXiaoPIC"
 uuid = "f2e81a34-5c6b-4e8d-9a2f-1b3c5d7e9f01"
-repo = "file:///home/hyzhou/simulation/LingXiaoPlasma/LingXiaoPIC.jl"
+repo = "https://github.com/henry2004y/LingXiaoPIC.jl.git"
