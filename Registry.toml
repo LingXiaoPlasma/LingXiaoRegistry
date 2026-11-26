@@ -13,5 +13,6 @@ b7e4c190-8d3a-4f12-9a5c-3e6b2d8f1a40 = { name = "LingXiaoBoltzX", path = "L/Ling
 c4d7e812-6a9b-4f10-8e3d-2a5b7c9d1e04 = { name = "LingXiaoFluid", path = "L/LingXiaoFluid" }
 c8d5a210-9e4b-4c23-8b6d-4f7e3a9c2b51 = { name = "LingXiaoHermite", path = "L/LingXiaoHermite" }
 da3856f9-2884-4a47-9307-aaf4072868e2 = { name = "LingXiaoPhysics", path = "L/LingXiaoPhysics" }
+f2e81a34-5c6b-4e8d-9a2f-1b3c5d7e9f01 = { name = "LingXiaoPIC", path = "L/LingXiaoPIC" }
 f7ba2add-ffdd-4721-8c66-500d843b2f9f = { name = "LingXiaoTest", path = "L/LingXiaoTest" }
 fc646fdc-dc5a-4f1f-b6ce-ba8261dcbc48 = { name = "LingXiaoIO", path = "L/LingXiaoIO" }
