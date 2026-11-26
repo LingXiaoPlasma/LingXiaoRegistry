@@ -9,6 +9,7 @@ description = "Local registry for LingXiaoPlasma packages"
 5d9e2f3a-0b1c-4d6e-9f2a-3b4c5d6e7f8a = { name = "LingXiaoCompute", path = "L/LingXiaoCompute" }
 6e0f3a4b-1c2d-4e7f-8a3b-4c5d6e7f8a9b = { name = "LingXiaoAMReX", path = "L/LingXiaoAMReX" }
 a8c90f12-3b4e-4d5a-9c1e-7f8a2b3c4d5e = { name = "AMReX", path = "A/AMReX" }
+b7e4c190-8d3a-4f12-9a5c-3e6b2d8f1a40 = { name = "LingXiaoBoltzX", path = "L/LingXiaoBoltzX" }
 c4d7e812-6a9b-4f10-8e3d-2a5b7c9d1e04 = { name = "LingXiaoFluid", path = "L/LingXiaoFluid" }
 c8d5a210-9e4b-4c23-8b6d-4f7e3a9c2b51 = { name = "LingXiaoHermite", path = "L/LingXiaoHermite" }
 da3856f9-2884-4a47-9307-aaf4072868e2 = { name = "LingXiaoPhysics", path = "L/LingXiaoPhysics" }
