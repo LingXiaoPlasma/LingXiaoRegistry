@@ -4,3 +4,4 @@ repo = "file:///home/hyzhou/simulation/LingXiaoPlasma/LingXiaoRegistry"
 description = "Local registry for LingXiaoPlasma packages"
 
 [packages]
+a8c90f12-3b4e-4d5a-9c1e-7f8a2b3c4d5e = { name = "AMReX", path = "A/AMReX" }
