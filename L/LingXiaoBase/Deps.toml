@@ -1,4 +1,5 @@
 [0]
 CommonSolve = "38540f10-b2f7-11e9-35d8-d573e4eb0ff2"
+PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
 StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
 TimerOutputs = "a759f4b9-e2f1-59dc-863e-4aeb61b1ea8f"
