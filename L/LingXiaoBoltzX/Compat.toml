@@ -6,7 +6,6 @@ JLD2 = "0.6"
 KernelAbstractions = ["0.9", "0.10"]
 Krylov = "0.10"
 LinearAlgebra = "1"
-LingXiaoAMReX = "0.1"
 LingXiaoBase = "0.2"
 LingXiaoBasis = "0.1"
 LingXiaoIO = "0.1"

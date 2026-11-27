@@ -3,7 +3,6 @@ AMReX = "0.1"
 FastGaussQuadrature = "1"
 JLD2 = "0.6"
 LinearAlgebra = "1"
-LingXiaoAMReX = "0.1"
 LingXiaoBase = ["0.1", "0.2"]
 LingXiaoBasis = "0.1"
 LingXiaoIO = "0.1"

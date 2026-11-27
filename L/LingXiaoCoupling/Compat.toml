@@ -1,6 +1,5 @@
 [0]
 AMReX = "0.1"
-LingXiaoAMReX = "0.1"
 LingXiaoBase = "0.2"
 LingXiaoFluid = "0.1"
 LingXiaoPIC = "0.1"
