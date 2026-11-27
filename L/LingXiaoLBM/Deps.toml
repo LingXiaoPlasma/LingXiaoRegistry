@@ -1,12 +1,12 @@
 [0]
 Adapt = "79e6a3ab-5dfb-504d-930d-738a2a938a0e"
 Atomix = "a9b6321e-bd34-4604-b9c9-b65b8de01458"
+Ionosphere = "8a2b5c6d-3e4f-4a9b-8c5d-6e7f8a9b0c1d"
 JLD2 = "033835bb-8acc-5ee8-8aae-3f567f8a3819"
 KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
 LingXiaoBase = "3b7e07d8-8b1b-46b8-9a97-da9cf6c28375"
 LingXiaoCompute = "5d9e2f3a-0b1c-4d6e-9f2a-3b4c5d6e7f8a"
 LingXiaoIO = "fc646fdc-dc5a-4f1f-b6ce-ba8261dcbc48"
-LingXiaoPhysics = "da3856f9-2884-4a47-9307-aaf4072868e2"
 PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
 ReadVTK = "dc215faf-f008-4882-a9f7-a79a826fadc3"
 StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"

@@ -2,7 +2,7 @@
 Aqua = "0.8"
 Batsrus = "0.10"
 ExplicitImports = "1"
-LingXiaoBase = "0.1"
+LingXiaoBase = ["0.1", "0.2"]
 PlasmaBO = "0.3"
 PlasmaPopulations = "0.2"
 SHA = "1"

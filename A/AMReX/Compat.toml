@@ -1,10 +1,10 @@
 [0]
-AMReX_jll = "26.7.0-26"
+AMReX_jll = "26.7"
 CxxWrap = "0.17"
 Libdl = "1"
 MPIPreferences = "0.1"
-OffsetArrays = "1.18.0-1"
+OffsetArrays = "1.18"
 PrecompileTools = "1.3.0-1"
-Preferences = "1.6.0-1"
+Preferences = "1.6"
 Scratch = "1"
 julia = "1.11.0-1"
