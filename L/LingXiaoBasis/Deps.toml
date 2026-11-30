@@ -1,7 +1,0 @@
-[0]
-FastGaussQuadrature = "442a2c76-b920-505d-bb47-c5924d526838"
-LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
-LingXiaoBase = "3b7e07d8-8b1b-46b8-9a97-da9cf6c28375"
-PolynomialBases = "c74db56a-226d-5e98-8bb0-a6049094aeea"
-PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
-StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
