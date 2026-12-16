@@ -1,3 +1,0 @@
-[0]
-ChainRulesCore = "1"
-ForwardDiff = ["0.10", "1"]

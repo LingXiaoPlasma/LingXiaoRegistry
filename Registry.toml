@@ -1,14 +1,12 @@
 name = "LingXiaoRegistry"
 uuid = "9297cd73-e98c-457b-96a8-ce091679fa19"
-repo = "https://github.com/henry2004y/LingXiaoRegistry.git"
+repo = "https://github.com/LingXiaoPlasma/LingXiaoRegistry.git"
 description = "Local registry for LingXiaoPlasma packages"
 
 [packages]
 15fcfd76-43dc-4eac-bf9f-42c776f6f5fa = { name = "LingXiaoLBM", path = "L/LingXiaoLBM" }
 3b7e07d8-8b1b-46b8-9a97-da9cf6c28375 = { name = "LingXiaoBase", path = "L/LingXiaoBase" }
-47cd2838-a960-420f-862c-bf8cfebb7396 = { name = "Exosphere", path = "E/Exosphere" }
 7f1a4b5c-2d3e-4f8a-9b4c-5d6e7f8a9b0c = { name = "LingXiaoCoupling", path = "L/LingXiaoCoupling" }
-8a2b5c6d-3e4f-4a9b-8c5d-6e7f8a9b0c1d = { name = "IonosphereElectrodynamics", path = "I/IonosphereElectrodynamics" }
 ad36db83-4690-44aa-b366-887931071af7 = { name = "LingXiaoBoltz", path = "L/LingXiaoBoltz" }
 b7e4c190-8d3a-4f12-9a5c-3e6b2d8f1a40 = { name = "LingXiaoBoltzX", path = "L/LingXiaoBoltzX" }
 c4d7e812-6a9b-4f10-8e3d-2a5b7c9d1e04 = { name = "LingXiaoFluid", path = "L/LingXiaoFluid" }
